@@ -103,7 +103,7 @@ Unapproved GitHub users, and submission files from anyone not on the approved li
 ### PR submission format
 
 - Put your file under **`submissions/<your-github-username>/<YYYY-MM-DD>-<slug>.json`** — exactly two directory levels, lower-case GitHub username as the folder, filename `[a-z0-9][a-z0-9._-]{0,80}.json`.
-- Open the PR from the GitHub account whose username matches the folder and was approved in your Spamlist contributor application.
+- Open the PR from the GitHub account whose username matches the folder and was approved in your Spamlist contributor application. The importer checks the folder username against the approved list, and the administrator also verifies that the PR author is that same account.
 - One file can contain 1–25 submissions; keep each file ≤ 256 KiB. Don't edit a file after it has been merged — add a new file for further submissions.
 - Copy **`templates/submission.example.json`** and adjust it:
 

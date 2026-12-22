@@ -26,7 +26,7 @@ Once approved you can also request a write-enabled Developer API key at https://
 - Use [`templates/submission.example.json`](templates/submission.example.json) as the starting point. Required top-level keys: `schema_version` (`1`) and `submissions` (array of 1–25 report objects).
 - Report fields: `target`, `category`, `severity`, `description`, optional `evidence` array, optional `observed_at` (ISO-8601, UTC recommended). See the table in [README.md](README.md#pr-submission-format). `source` is set automatically.
 - Keep one file ≤ 256 KiB and at most 25 submissions per file. Do not put files deeper than `submissions/<username>/`; other paths are ignored.
-- Open the PR **from the approved GitHub account**. The PR title should be `submission: <short description>` and the description should identify the website/operator and confirm the checklist below.
+- Open the PR **from the approved GitHub account**. The PR title should be `submission: <short description>` and the description should identify the website/operator and confirm the checklist below. The importer validates the folder username against the approved list; the administrator also checks that the PR author matches the folder.
 - **Do not edit a file that is already merged.** Add a new file for further submissions. The importer treats merged files as immutable; edits after import are ignored (and duplicates would be skipped).
 - Do not include API keys, passwords, private keys, other people's sensitive personal data, or unverifiable claims. Prefer public evidence URLs (screenshots, headers, logs) with a concise explanation.
 
