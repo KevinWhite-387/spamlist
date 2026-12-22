@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "submissions": [
+    {
+      "target": "billing@phishing-demo.example",
+      "category": "phishing",
+      "severity": "high",
+      "description": "Credential-harvesting page impersonating our billing portal; submits card details after login.",
+      "evidence": [
+        "https://example.com/evidence/landing-page.png"
+      ],
+      "observed_at": "2026-12-22T09:00:00Z"
+    }
+  ]
+}
